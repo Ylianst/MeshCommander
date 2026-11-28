@@ -14,13 +14,13 @@ On Windows, simply go to [MeshCommander.com/meshcommander](https://www.meshcomma
 NPM Installation
 -----------------
 
-On Windows, Linux and MacOS, you can install MeshCommander from the Node Package Manager (NPM). Once you have NodeJS installed on your computer, you can do:
+On Windows, Linux and macOS, you can install MeshCommander from the Node Package Manager (NPM). Once you have NodeJS installed on your computer, you can do:
 
 ```
 	mkdir meshcommander
 	cd meshcommander
 	npm install meshcommander
-	node node_modules\meshcommander
+	node node_modules/meshcommander
 ```
 
 This will start a small web server on port 3000 that you can access using a browser to use MeshCommander at http://127.0.0.1:3000.
