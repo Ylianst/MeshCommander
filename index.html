@@ -278,10 +278,10 @@
 <!-- ###END###{Look-Unite} -->
 </head>
 <!-- ###BEGIN###{!ContextMenus} -->
-<body onunload=cleanup()>
+<body onpagehide=cleanup()>
 <!-- ###END###{!ContextMenus} -->
 <!-- ###BEGIN###{ContextMenus} -->
-<body onunload=cleanup() oncontextmenu=handleContextMenu(event)>
+<body onpagehide=cleanup() oncontextmenu=handleContextMenu(event)>
 <!-- ###END###{ContextMenus} -->
     <div id=id_topheader class=header>
         <!-- ###BEGIN###{!Look-MeshCentral} -->
