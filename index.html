@@ -9213,7 +9213,7 @@
             if (amtsysstate) { n += '-' + amtsysstate['AMT_GeneralSettings'].response['HostName']; }
             n += '-' + d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2) + '-' + ('0' + d.getHours()).slice(-2) + '-' + ('0' + d.getMinutes()).slice(-2);
             // ###BEGIN###{!Mode-NodeWebkit}
-            Q('Desk')['toBlob']( function (blob) { saveAs(blob, n + '.jpg'); } );
+            Q('Desk')['toBlob']( function (blob) { saveAs(blob, n + '.png'); } );
             // ###END###{!Mode-NodeWebkit}
             // ###BEGIN###{Mode-NodeWebkit}
             var b64image = document.getElementById('Desk').toDataURL('image/png').split(',')[1];
